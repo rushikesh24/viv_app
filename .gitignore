@@ -1,0 +1,36 @@
+# -------------------- Python --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+instance/
+*.db
+*.sqlite3
+*.log
+.vscode/
+.idea/
+*.swp
+
+# -------------------- Node / React --------------------
+node_modules/
+build/
+dist/
+.DS_Store
+*.pem
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
